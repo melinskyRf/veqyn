@@ -25,7 +25,7 @@ Inicie com `npm run dev` e abra o endereço indicado pelo terminal.
 - [`src/lib/discord-auth.ts`](src/lib/discord-auth.ts)
 - [Dependências e comandos](package.json)
 
-Configure o identificador público do aplicativo Discord e registre a URL de retorno com /callback. O estado local de login serve à interface. Autorizações de dados devem ser validadas no servidor.
+Configure o mesmo identificador de aplicativo em `src/lib/discord-auth.ts` e `src/routes/api/public/discord-exchange.ts`. Registre a URL de retorno com `/callback` e defina `DISCORD_CLIENT_SECRET` somente no servidor. Para a lista de espera, aplique a migração em `supabase/migrations` em um banco de teste. O estado local de login serve à interface. Autorizações de dados devem ser validadas no servidor.
 
 ## Validação e publicação
 
